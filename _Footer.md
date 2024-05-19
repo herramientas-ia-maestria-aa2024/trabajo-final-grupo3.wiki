@@ -1,1 +1,2 @@
-:)
+![Logo del Proyecto](https://www.utpl.edu.ec/sites/default/files/archivos/marca%20UTPL%202018-01.png)
+
