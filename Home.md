@@ -4,13 +4,13 @@ Bienvenido a la wiki del proyecto. Aquí encontrarás toda la documentación nec
 
 ## 📑 Índice de Contenidos
 
-- [📘 Introducción](introduccion.md)
-- [📚 Marco teórico de las tecnologías/librerías usadas](marco-teorico.md)
-- [📊 Descripción del dataset usado](descripcion-dataset.md)
-- [🔧 Descripción de los pasos realizados en el proyecto](pasos-proyecto.md)
-  - [🖼️ Descripción de las visualizaciones generadas](visualizaciones.md)
-- [📝 Conclusiones](conclusiones.md)
-- [🔖 Bibliografía](bibliografia.md)
+- [📘 Introducción](/.introduccion.md)
+- [📚 Marco teórico de las tecnologías/librerías usadas](/.marco-teorico.md)
+- [📊 Descripción del dataset usado](/.descripcion-dataset.md)
+- [🔧 Descripción de los pasos realizados en el proyecto](/.pasos-proyecto.md)
+  - [🖼️ Descripción de las visualizaciones generadas](/.visualizaciones.md)
+- [📝 Conclusiones](/.conclusiones.md)
+- [🔖 Bibliografía](/.bibliografia.md)
 
 ---
 
@@ -52,11 +52,13 @@ Listado de todas las fuentes y referencias utilizadas durante el desarrollo del 
 
 ## 👥 Colaboradores
 
-- **Nombre del Colaborador 1** - [GitHub](https://github.com/colaborador1)
-- **Nombre del Colaborador 2** - [GitHub](https://github.com/colaborador2)
+- **María Juarez** - [GitHub](https://github.com/colaborador1)
+- **Fabricio Paredes** - [GitHub](https://github.com/colaborador1)
+- **Roberto Valladolid** - [GitHub](https://github.com/colaborador1)
+- **Bryant Portilla** - [GitHub](https://github.com/colaborador1)
 
 ---
 
-## 📫 Contacto
+## 📫 Programa
 
-Para más información o preguntas, por favor contacta a [nombre@correo.com](mailto:nombre@correo.com).
+Maestría en Inteligencia Artificial
