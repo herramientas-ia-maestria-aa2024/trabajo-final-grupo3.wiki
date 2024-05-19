@@ -1,0 +1,6 @@
+# Bibliografía
+
+Listado de todas las fuentes y referencias utilizadas durante el desarrollo del proyecto.
+
+1. **Referencia 1**: Descripción...
+2. **Referencia 2**: Descripción...
