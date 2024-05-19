@@ -20,4 +20,4 @@ Propuestas para trabajos futuros incluyen...
 
 ---
 
-[Volver al Inicio](./Home.md)
+[Volver al Inicio](./Home)

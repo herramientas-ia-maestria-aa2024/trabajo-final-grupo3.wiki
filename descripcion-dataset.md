@@ -22,4 +22,4 @@ El dataset consta de las siguientes columnas:
 
 ---
 
-[Volver al Inicio](./Home.md)
+[Volver al Inicio](./Home)

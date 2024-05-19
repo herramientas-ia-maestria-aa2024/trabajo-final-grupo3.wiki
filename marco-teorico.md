@@ -20,4 +20,4 @@ En esta sección se describe el marco teórico y se detallan las tecnologías y 
 
 ---
 
-[Volver al Inicio](./Home.md)
+[Volver al Inicio](./Home)

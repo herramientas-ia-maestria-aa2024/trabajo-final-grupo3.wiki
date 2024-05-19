@@ -16,7 +16,7 @@ Descripción del paso 3.
 
 ## 🖼️ Paso 4: Visualizaciones Generadas
 
-Para una descripción detallada de las visualizaciones generadas durante el proyecto, consulta la página de [Visualizaciones](./visualizaciones.md).
+Para una descripción detallada de las visualizaciones generadas durante el proyecto, consulta la página de [Visualizaciones](./visualizaciones).
 
 
-[Volver al Inicio](./Home.md)
+[Volver al Inicio](./Home)

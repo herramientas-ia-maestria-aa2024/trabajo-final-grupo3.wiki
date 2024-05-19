@@ -14,4 +14,4 @@ Este proyecto es importante porque...
 
 ---
 
-[Volver al Inicio](./Home.md)
+[Volver al Inicio](./Home)

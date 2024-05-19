@@ -4,13 +4,13 @@ Bienvenido a la wiki del proyecto. Aquí encontrarás toda la documentación nec
 
 ## 📑 Índice de Contenidos
 
-- [📘 Introducción](./introduccion.md)
-- [📚 Marco teórico de las tecnologías/librerías usadas](./marco-teorico.md)
-- [📊 Descripción del dataset usado](./descripcion-dataset.md)
-- [🔧 Descripción de los pasos realizados en el proyecto](./pasos-proyecto.md)
-  - [🖼️ Descripción de las visualizaciones generadas](./visualizaciones.md)
-- [📝 Conclusiones](./conclusiones.md)
-- [🔖 Bibliografía](./bibliografia.md)
+- [📘 Introducción](./introduccion)
+- [📚 Marco teórico de las tecnologías/librerías usadas](./marco-teorico)
+- [📊 Descripción del dataset usado](./descripcion-dataset)
+- [🔧 Descripción de los pasos realizados en el proyecto](./pasos-proyecto)
+  - [🖼️ Descripción de las visualizaciones generadas](./visualizaciones)
+- [📝 Conclusiones](./conclusiones)
+- [🔖 Bibliografía](./bibliografia)
 
 ---
 
