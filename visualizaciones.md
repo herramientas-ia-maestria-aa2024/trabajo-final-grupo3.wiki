@@ -6,11 +6,11 @@ En esta sección se describe brevemente cada una de las visualizaciones generada
 
 Descripción: Utilizando la librería xxx
 
-## Librería 2: Diagrama de Dispersión
+## Librería 2: Bokeh
 
 Descripción: Utilizando la librería xxx
 
-## Librería 3: Histograma
+## Librería 3: Pywalker
 
 Descripción: Utilizando la librería xxx
 

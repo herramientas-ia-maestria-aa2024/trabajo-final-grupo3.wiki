@@ -1,4 +1,4 @@
-# 🏠 Bienvenido a la Wiki del Proyecto
+# 🏠 Proyecto final - Wiki
 
 Bienvenido a la wiki del proyecto. Aquí encontrarás toda la documentación necesaria para comprender y trabajar con el proyecto. Utiliza el índice a continuación para navegar por las secciones principales.
 
