@@ -1,12 +1,23 @@
-# Conclusiones
+# 📝 Conclusiones
 
 En esta sección se presentan las conclusiones del proyecto, incluyendo los resultados obtenidos, las lecciones aprendidas y posibles trabajos futuros.
 
-## Resultados Obtenidos
-Descripción...
+## 🏆 Resultados Obtenidos
 
-## Lecciones Aprendidas
-Descripción...
+Los principales resultados obtenidos fueron...
 
-## Trabajos Futuros
-Descripción...
+## 💡 Lecciones Aprendidas
+
+Durante el desarrollo del proyecto, se aprendieron las siguientes lecciones:
+
+- Lección 1
+- Lección 2
+- Lección 3
+
+## 🔮 Trabajos Futuros
+
+Propuestas para trabajos futuros incluyen...
+
+---
+
+[Volver al Inicio](./Home.md)
