@@ -106,9 +106,37 @@ Visualización:
 
 
 ### Gráfica 2
-Nombre:
+Nombre: Total de accesos por Curso
 
 Código:
+
+```python
+output_notebook()
+
+# Agrupar datos por `name`
+grouped_df = df_mergue.groupby('name')['total_access_'].sum().reset_index()
+
+# Crear fuente de datos
+source = ColumnDataSource(grouped_df)
+
+# Lista de categorías de `name`
+course_names = list(grouped_df['name'])
+p = figure(x_range=course_names, title='Total de Accesos por Nombre del Curso', height=350, width=800, toolbar_location=None, tools="")
+
+# Crear gráfico de barras
+p.vbar(x='name', top='total_access_', width=0.9, source=source, legend_field="name",
+       line_color='white', fill_color=factor_cmap('name', palette=Spectral6, factors=course_names))
+
+p.xgrid.grid_line_color = None
+p.y_range.start = 0
+p.xaxis.axis_label = 'Nombre del Curso'
+p.yaxis.axis_label = 'Total de Accesos'
+p.xaxis.major_label_orientation = 0.8
+p.legend.orientation = "horizontal"
+p.legend.location = "top_center"
+
+show(p)
+```
 
 Visualización:
 
