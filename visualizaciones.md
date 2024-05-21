@@ -12,7 +12,7 @@ Importación de librerias:
 `import matplotlib.pyplot as plt`.
 
 ### Gráfica 1
-Nombre:
+Nombre: Gráfico de barras: Total de Accesos por Día de la Semana
 
 Código:
 ```python
@@ -29,9 +29,22 @@ plt.show()
 Visualización:
 
 ### Gráfica 2
-Nombre:
+Nombre: Gráfico de Barras: Minutos Totales de Interacción por Día
 
 Código:
+
+```python
+grouped_df = df_mergue.groupby('created_at_day')['total_interaction_minutes'].sum().reset_index()
+plt.figure(figsize=(10, 6))
+plt.bar(grouped_df['created_at_day'], grouped_df['total_interaction_minutes'], color='skyblue')
+plt.title('Minutos Totales de Interacción por Día')
+plt.xlabel('Día de la Semana')
+plt.ylabel('Minutos Totales de Interacción')
+plt.xticks(rotation=45)
+plt.grid(axis='y', linestyle='--', alpha=0.7)
+plt.show()
+```
+
 
 Visualización:
 
