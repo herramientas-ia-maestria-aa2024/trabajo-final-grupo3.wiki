@@ -6,13 +6,54 @@ En esta sección se describe brevemente cada una de las visualizaciones generada
 
 Descripción: Utilizando la librería Matplotlib, se generaron visualizaciones estáticas y de alta calidad. Matplotlib es una librería de Python ampliamente utilizada para crear gráficos bidimensionales en una variedad de formatos.
 
+### Gráfica 1
+Nombre:
+
+Código:
+
+Visualización:
+
+### Gráfica 2
+Nombre:
+
+Código:
+
+Visualización:
+
 ## Librería 2: Bokeh
 
 Descripción: Utilizando la librería Bokeh, se crearon visualizaciones interactivas que permiten una exploración más dinámica de los datos.
+
+### Gráfica 1
+Nombre:
+
+Código:
+
+Visualización:
+
+### Gráfica 2
+Nombre:
+
+Código:
+
+Visualización:
 
 ## Librería 3: Pywalker
 
 Descripción: Utilizando la librería Pywalker, se exploraron los datos de manera interactiva. Pywalker proporciona una interfaz gráfica que permite generar visualizaciones y análisis de datos rápidamente
 
+### Gráfica 1
+Nombre:
+
+Código:
+
+Visualización:
+
+### Gráfica 2
+Nombre:
+
+Código:
+
+Visualización:
 
 [Volver al Inicio](./Home)
