@@ -8,6 +8,19 @@ Descripción: Utilizando la librería Matplotlib, se generaron visualizaciones e
 
 Instalación:Para instalar Matplotlib, usa el comando `pip install matplotlib`.
 
+```python
+import matplotlib.pyplot as plt
+import pandas as pd
+plt.figure(figsize=(10, 6))
+df_mergue.groupby('created_at_day')['total_access_'].sum().plot(kind='bar')
+plt.title('Total de Accesos por Día de la Semana')
+plt.xlabel('Día de la Semana')
+plt.ylabel('Total de Accesos')
+plt.xticks(rotation=45)
+plt.grid(True)
+plt.show()
+
+
 ### Gráfica 1
 Nombre:
 
