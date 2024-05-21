@@ -142,7 +142,16 @@ Visualización:
 
 ## Librería 3: Pywalker
 
-Descripción: Utilizando la librería Pywalker, se exploraron los datos de manera interactiva. Pywalker proporciona una interfaz gráfica que permite generar visualizaciones y análisis de datos rápidamente
+Descripción: Utilizando la librería Pywalker, se exploraron los datos de manera interactiva. Pywalker proporciona una interfaz gráfica que permite generar visualizaciones y análisis de datos rápidamente.
+
+
+Instalación: Para instalar Pywalker, usa el comando `pip install pygwalker`.
+
+Importación de librerias: 
+`import pygwalker as pyg`.
+
+Pywalker levanta una interfaz gráfica dentro del notebook en la que se puede configurar dinamicamente que columnas mostrar, asimismo varias posibles combinaciones para poder interpretar mejor los datos.
+Para levantar la interfaz: `walker = pyg.walk(df_mergue)`.
 
 ### Gráfica 1
 Nombre:
