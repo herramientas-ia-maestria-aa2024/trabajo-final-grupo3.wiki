@@ -59,6 +59,19 @@ Visualización:
 
 Descripción: Utilizando la librería Bokeh, se crearon visualizaciones interactivas que permiten una exploración más dinámica de los datos.
 
+Instalación: Para instalar Matplotlib, usa el comando `pip install bokeh`.
+
+Importación de librerias: 
+
+```python
+from bokeh.plotting import figure, show, output_notebook
+from bokeh.models import ColumnDataSource
+from bokeh.layouts import column
+from bokeh.transform import factor_cmap
+from bokeh.palettes import Spectral6
+```
+
+
 ### Gráfica 1
 Nombre:
 
