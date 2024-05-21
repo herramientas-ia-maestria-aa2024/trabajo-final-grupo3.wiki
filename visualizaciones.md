@@ -28,6 +28,10 @@ plt.show()
 
 Visualización:
 
+<img width="500" alt="l1_g1" src="https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo3/assets/23688751/8c0cd884-56a7-4ae9-ab5d-9af46d26c700">
+
+
+
 ### Gráfica 2
 Nombre: Gráfico de Barras: Minutos Totales de Interacción por Día
 
@@ -45,8 +49,11 @@ plt.grid(axis='y', linestyle='--', alpha=0.7)
 plt.show()
 ```
 
-
 Visualización:
+
+<img width="500" alt="l1_g2" src="https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo3/assets/23688751/a1c5bc6b-a06b-4ef5-bf14-b4cdc8a9f0d0">
+
+
 
 ## Librería 2: Bokeh
 
