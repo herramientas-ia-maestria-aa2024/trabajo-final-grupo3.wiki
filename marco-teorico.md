@@ -46,7 +46,15 @@ Para el desarrollo del proyecto se han utilizado librerías que hemos estudiado 
 
 **Descripción**: 
 
-**Beneficios**:
+**Beneficios**: Bokeh
+- Beneficio 1: 
+- Beneficio 2: 
+
+## 📌 Bokeh
+
+**Descripción**: 
+
+**Beneficios**: 
 - Beneficio 1: 
 - Beneficio 2: 
 
