@@ -6,11 +6,16 @@ En esta sección se describe brevemente cada una de las visualizaciones generada
 
 Descripción: Utilizando la librería Matplotlib, se generaron visualizaciones estáticas y de alta calidad. Matplotlib es una librería de Python ampliamente utilizada para crear gráficos bidimensionales en una variedad de formatos.
 
-Instalación:Para instalar Matplotlib, usa el comando `pip install matplotlib`.
+Instalación: Para instalar Matplotlib, usa el comando `pip install matplotlib`.
 
+Importación de `pip install matplotlib`.:
+`import matplotlib.pyplot as plt`.
+
+### Gráfica 1
+Nombre:
+
+Código:
 ```python
-import matplotlib.pyplot as plt
-import pandas as pd
 plt.figure(figsize=(10, 6))
 df_mergue.groupby('created_at_day')['total_access_'].sum().plot(kind='bar')
 plt.title('Total de Accesos por Día de la Semana')
@@ -20,12 +25,6 @@ plt.xticks(rotation=45)
 plt.grid(True)
 plt.show()
 ```
-
-
-### Gráfica 1
-Nombre:
-
-Código:
 
 Visualización:
 
