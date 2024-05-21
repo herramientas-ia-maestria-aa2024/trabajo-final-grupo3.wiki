@@ -6,6 +6,8 @@ En esta sección se describe brevemente cada una de las visualizaciones generada
 
 Descripción: Utilizando la librería Matplotlib, se generaron visualizaciones estáticas y de alta calidad. Matplotlib es una librería de Python ampliamente utilizada para crear gráficos bidimensionales en una variedad de formatos.
 
+Instalación:Para instalar Matplotlib, usa el comando `pip install matplotlib`.
+
 ### Gráfica 1
 Nombre:
 
