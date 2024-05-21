@@ -8,7 +8,7 @@ Descripción: Utilizando la librería Matplotlib, se generaron visualizaciones e
 
 Instalación: Para instalar Matplotlib, usa el comando `pip install matplotlib`.
 
-Importación de `pip install matplotlib`.:
+Importación de librerias: 
 `import matplotlib.pyplot as plt`.
 
 ### Gráfica 1
