@@ -19,6 +19,7 @@ plt.ylabel('Total de Accesos')
 plt.xticks(rotation=45)
 plt.grid(True)
 plt.show()
+```
 
 
 ### Gráfica 1
