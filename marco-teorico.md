@@ -18,13 +18,21 @@ Para el desarrollo del proyecto se han utilizado librerías que hemos estudiado 
 - Beneficio 1: Permite establecer conexiones con una instancia de MongoDB, ya sea local o remota, y gestionar estas conexiones de manera eficiente.
 - Beneficio 2: Soporta la creación de consultas complejas y la aplicación de filtros, permitiendo extraer datos específicos de manera eficiente.
 
-## 📌 Seaborn
+# 📌 Seaborn
 
 **Descripción**: Es una librería  de visualización de datos en Python construida sobre Matplotlib, permite crear gráficos estadísticos de forma fácil.
 
 **Beneficios**:
 - Beneficio 1: Mejora la estética de los gráficos creados con Matplotlib, utiliza estilos predeterminados agradables convirtiendo en gráficos más atractivos visualmente.
 - Beneficio 2: Se integra eficiente con estructuras de datos como DataFrames de Pandas, lo que simplifica la visualización de datos de series temporales y conjuntos de datos tabulares.
+
+# 📌 Matplotlib.pyplot 
+
+**Descripción**: La librería matplotlib se ha utilizado para crear gráficas y diagramas de gran calidad. Es una alternativa open source a MATLAB. pyplot es un módulo Matplotlib que propone varias funciones sencillas para añadir elementos tales como líneas, imágenes o textos a los ejes de un gráfico
+
+**Beneficios**:
+- Beneficio 1: Permite personalización para casi todos los aspectos del gráfico, incluyendo títulos, etiquetas, leyendas, colores, estilos de línea, y más.
+- Beneficio 2: Funciona muy bien con arrays de NumPy, lo que facilita la visualización de datos científicos y numéricos.
 ---
 
 [Volver al Inicio](./Home)
