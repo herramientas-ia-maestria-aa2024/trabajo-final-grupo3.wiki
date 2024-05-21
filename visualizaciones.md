@@ -71,13 +71,39 @@ from bokeh.transform import factor_cmap
 from bokeh.palettes import Spectral6
 ```
 
-
 ### Gráfica 1
-Nombre:
+Nombre: Total de accesos por Jornada
 
 Código:
 
+```python
+output_notebook()
+# Agrupar datos por `working_day`
+grouped_df = df_mergue.groupby('working_day')['total_access_'].sum().reset_index()
+source = ColumnDataSource(grouped_df)
+
+# Lista de categorías de `working_day`
+working_days = list(grouped_df['working_day'])
+p = figure(x_range=working_days, title='Total de Accesos por Working Day', height=350, width=800)
+
+# Crear gráfico de barras
+p.vbar(x='working_day', top='total_access_', width=0.9, source=source, legend_field="working_day",
+       line_color='white', fill_color=factor_cmap('working_day', palette=Spectral6, factors=working_days))
+
+p.xgrid.grid_line_color = None
+p.y_range.start = 0
+p.xaxis.axis_label = 'Working Day'
+p.yaxis.axis_label = 'Total de Accesos'
+p.legend.orientation = "horizontal"
+p.legend.location = "top_center"
+
+show(p)
+```
+
 Visualización:
+
+<img width="745" alt="l2_g1" src="https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo3/assets/23688751/92b1cd42-83f1-4b47-81bc-c7f60d4e8ba4">
+
 
 ### Gráfica 2
 Nombre:
