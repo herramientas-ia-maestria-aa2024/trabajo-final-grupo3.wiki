@@ -153,6 +153,11 @@ Importación de librerias:
 Pywalker levanta una interfaz gráfica dentro del notebook en la que se puede configurar dinamicamente que columnas mostrar, asimismo varias posibles combinaciones para poder interpretar mejor los datos.
 Para levantar la interfaz: `walker = pyg.walk(df_mergue)`.
 
+Al ejecutar el comando nos mostrara una interfaz como esta
+
+<img width="1080" alt="pywalker" src="https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo3/assets/23688751/1d72e9f7-d445-47d9-bb00-bf3c69cc2820">
+
+
 ### Gráfica 1
 Nombre:
 
