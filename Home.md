@@ -46,7 +46,11 @@ En esta sección se presentan las conclusiones del proyecto, incluyendo los resu
 
 ## 🔖 Bibliografía
 
-Listado de todas las fuentes y referencias utilizadas durante el desarrollo del proyecto.
+•	Ortega Candel, J. M. (2022). Big data, machine learning y data science en Python: (1 ed.). RA-MA Editorial. [Capítulo 7 – Redes Neuronales Artificiales – Introducción a Tensor Flow.Links to an external site.](https://elibro.net/es/ereader/bibliotecautpl/230290?page=262)
+•	DataScientest. Obtenido de https://datascientest.com/es/pandas-python.
+•	chools, T. d. (2024). The datas chools. Obtenido de ttps://thedataschools.com/python/pymongo/
+•	DataScientest. (Enero de 2024). Obtenido de https://datascientest.com/es/seaborn-la-herramienta-de-data-visualization-python#:~:text=Seaborn%20es%20una%20biblioteca%20para,y%20comprender%20r%C3%A1pidamente%20los%20datos.
+•	datascientest. (2024). https://datascientest.com/es/todo-sobre-matplotlib. Obtenido de https://datascientest.com/es/todo-sobre-matplotlib
 
 ---
 
