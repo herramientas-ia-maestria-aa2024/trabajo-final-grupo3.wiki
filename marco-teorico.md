@@ -1,8 +1,8 @@
 # 📚 Marco Teórico de las Tecnologías/Librerías Usadas
 
-En esta sección se describe el marco teórico y se detallan las tecnologías y librerías utilizadas en el proyecto, incluyendo sus características y beneficios.
+Para el desarrollo del proyecto se han utilizado librerías que hemos estudiado y  nuevas que, han permitido conocer la funcionalidad para aplicar y obtener los resultados esperados. A continuación, se describe cada una de ellas y sus beneficios.
 
-## 📌 Tecnología/Librería 1
+## 📌 Pandas
 
 **Descripción**: Breve descripción de la tecnología/librería 1.
 
@@ -12,7 +12,7 @@ En esta sección se describe el marco teórico y se detallan las tecnologías y 
 
 ## 📌 Tecnología/Librería 2
 
-**Descripción**: Breve descripción de la tecnología/librería 2.
+**Descripción**: Es una biblioteca de Python que proporciona una interfaz para interactuar con MongoDB desde aplicaciones Python. MongoDB es una base de datos NoSQL popular y de código abierto que se utiliza ampliamente para almacenar y gestionar grandes volúmenes de datos (chools, 2024)
 
 **Beneficios**:
 - Beneficio 1
