@@ -61,7 +61,7 @@ Para el desarrollo del proyecto se ha utilizado la plataforma Google Colab y se 
 
 ### 📌 Bokeh
 
-**Descripción**: 
+**Descripción**: Es una biblioteca de visualización de datos en Python que permite crear gráficos interactivos y presentaciones visuales de Alta calidad.
 
 **Beneficios**: 
 - Beneficio 1: 
