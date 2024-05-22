@@ -1,7 +1,7 @@
 # 📚 Marco Teórico de las Tecnologías/Librerías Usadas
 
 Para el desarrollo del proyecto se han utilizado librerías que hemos estudiado y  nuevas que, han permitido conocer la funcionalidad para aplicar y obtener los resultados esperados. A continuación, se describe cada una de ellas y sus beneficios.
-
+## 📌 E
 ## 📌 LIBRERÍAS
 ### 📌 Pandas
 
