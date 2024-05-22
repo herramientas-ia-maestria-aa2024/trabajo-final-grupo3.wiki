@@ -53,15 +53,15 @@ Para el desarrollo del proyecto se ha utilizado la plataforma Google Colab y se 
 ---
 ### 📌 Pywalker
 
-**Descripción**: 
+**Descripción**: Es una biblioteca de Python que simplifica el análisis y la visualización de datos. Proporciona una interfaz intuitiva similar a Tableau, lo que facilita la creación de visualizaciones interactivas y el análisis estadístico de conjuntos de datos con pocas líneas de código.
 
-**Beneficios**: Bokeh
-- Beneficio 1: 
-- Beneficio 2: 
+**Beneficios**: 
+- Beneficio 1: Permite cambiar el tamaño, el color, la forma y la opacidad de los puntos.También permite agregar títulos y etiquetas a los gráficos para hacerlos más descriptivos.
+- Beneficio 2: Permite filtrar datos basados en valores específicos o rangos de valores. Así también seleccionar variables específicas para visualizar y ocultar otras variables que no sean relevantes en ese momento.
 
 ### 📌 Bokeh
 
-**Descripción**: Es una biblioteca de Python que simplifica el análisis y la visualización de datos. Proporciona una interfaz intuitiva similar a Tableau, lo que facilita la creación de visualizaciones interactivas y el análisis estadístico de conjuntos de datos con pocas líneas de código.
+**Descripción**: 
 
 **Beneficios**: 
 - Beneficio 1: 
