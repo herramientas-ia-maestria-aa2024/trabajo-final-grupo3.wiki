@@ -1,7 +1,8 @@
 # 🖼️ Descripción de las Visualizaciones Generadas
 
 En esta sección se describe brevemente cada una de las visualizaciones generadas durante el proyecto. Estas visualizaciones ayudan a entender mejor los datos y los resultados obtenidos.
-##Libreria 1: Seaborn
+
+## Libreria 1: Seaborn
 
 Descripción: Utilizandi la libreria Seaborn, se genero la visualizacion de valores nulos para validar ña calidad de los datos.
 
