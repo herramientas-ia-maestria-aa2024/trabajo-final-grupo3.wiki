@@ -4,7 +4,7 @@ Aquí se detalla cada paso seguido durante el desarrollo del proyecto, desde la 
 
 ## 🛠️ Paso 1: Recolección de Datos
 
-En este primer paso, se recolectaron datos necesarios para el trabajo final. Estas fuentes de información indican el acceso de los usuarios en algunos cursos del LMS Canvas para el periodo Abr/2024-Ago/2024 de la Modalidad Abierta y a Distancia de Grado de la Universidad Técnica particular de Loja. Esta fuente de información reposa en la base de datos mongo que administra la Dirección General de Tecnología y Transformación Digital.
+En este primer paso, se recolectaron datos necesarios para el trabajo final. Estas fuentes de información o dataset indican el acceso de los usuarios en algunos cursos del LMS Canvas para el periodo Abr/2024-Ago/2024 de la Modalidad Abierta y a Distancia de Grado de la Universidad Técnica particular de Loja. Esta fuente de información reposa en la base de datos mongo que administra la Dirección General de Tecnología y Transformación Digital.
 
 La recolección de datos incluyó dos fuentes de información:
 
@@ -16,25 +16,25 @@ Estas dos fuentes de información se obtuvieron desde la base de datos mongo, la
 
 ## 🛠️ Paso 2: Análisis Exploratorio de Datos (EDA)
 
-La limpieza de datos es un paso crucial para asegurar la calidad y precisión del análisis de estas datis. Durante este paso, se realizaron las siguientes tareas:
+El análisis exploratorio de datos (EDA) se realizó para comprender mejor las características y patrones dentro de los datos. Durante este paso, se llevaron a cabo las siguientes actividades:
 
-1. **Análisis de los datos**: Se identificaron y eliminaron registros duplicados para evitar redundancias.
+1. **Análisis de datos**: Se identificó el volumen de información de cada dataset, las variables o columnas de cada fuente de información, además de valores nulos. Esta información fue graficada para entender los datos de manera visual.
 
-1. **Eliminación de Datos Duplicados**: Se identificaron y eliminaron registros duplicados para evitar redundancias.
+1. **Eliminación de Datos Duplicados**: No se identificaron registros duplicados, debido a que la obtención de información se la realizó de registros únicos.
    
-2. **Tratamiento de Valores Nulos**: Se manejaron los valores nulos mediante técnicas adecuadas, como la imputación con valores promedio o la eliminación de registros incompletos.
+2. **Tratamiento de Valores Nulos**: Se conservaron valores nulos debido a que se encontraban en variables poco relevantes para tratamientos de los datos.
    
-3. **Estandarización de Formatos**: Se aseguraron que todos los campos de fecha y hora estuvieran en un formato consistente. También se estandarizaron otros campos importantes, como identificadores y nombres.
+3. **Eliminación de datos**: Se realizó la eliminación de variables o columnas que no se consideran innecesarias para obtener el acceso de los usuarios a la plataforma Canvas, estos datos eliminados no daban contexto y se encontraban la mayor cantidad de valores vacíos.
 
 ## 🛠️ Paso 3: Limpieza y Transformación de Datos
 
-El análisis exploratorio de datos (EDA) se realizó para comprender mejor las características y patrones dentro de los datos. Durante este paso, se llevaron a cabo las siguientes actividades:
+La limpieza y transformación de datos es un paso crucial para asegurar la calidad y precisión del análisis de datos. Durante este paso, se realizaron las siguientes tareas:
 
-1. **Estadísticas Descriptivas**: Se calcularon estadísticas descriptivas, como la media, mediana, desviación estándar, entre otros, para diferentes variables del dataset.
-   
-2. **Detección de Outliers**: Se identificaron y analizaron valores atípicos que podrían afectar el análisis.
-   
-3. **Análisis de Correlación**: Se realizaron análisis de correlación para identificar relaciones entre diferentes variables.
+1. **Estadísticas Descriptivas**: Se analizaron los datos en las variables numéricas y categóricas para conocer la calidad de los datos.
+
+2. **Estandarización de Formatos**: Se aseguraron que todos los campos de fecha y hora estuvieran en un formato consistente para el tratamiento y análisis de la información.
+
+3. **Creación de columnas**: Se crearon 5 columnas para poder obtener un análisis global del trabajo.
 
 ## 🖼️ Paso 4: Visualizaciones Generadas
 
