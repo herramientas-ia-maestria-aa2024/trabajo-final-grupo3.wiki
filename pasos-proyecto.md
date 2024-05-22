@@ -4,11 +4,11 @@ Aquí se detalla cada paso seguido durante el desarrollo del proyecto, desde la 
 
 ## 🛠️ Paso 1: Recolección de Datos
 
-En este primer paso, se recolectaron los datos necesarios para el análisis. La recolección de datos incluyó dos fuentes principales:
+En este primer paso, se recolectaron los datos necesarios para el trabajo final. La recolección de datos incluyó dos fuentes principales:
 
-1. **Accesos de Usuarios**: Se obtuvieron registros de acceso de usuarios a diferentes páginas en la plataforma Canvas, que incluían información sobre el tiempo de interacción, el tipo de solicitud, la URL visitada, entre otros.
+1. **Accesos de Usuarios**: Se obtuvieron registros de accesos de usuarios a diferentes cursos de la plataforma LMS CANVAS. La información es de desde el 08/04/2024 al 14/04/2024, es decir de la primera semana de abril del año presente. Esta fuente de información reposa en la base de datos mongo de administra al DGTITD de la Universidad Técnica particular de Loja., que incluían información sobre el tiempo de interacción, el tipo de solicitud, la URL visitada, entre otros.
    
-2. **Cursos en Canvas**: Se recopiló información detallada sobre los cursos disponibles en la plataforma Canvas, incluyendo identificadores únicos, nombres de cursos, fechas de inicio y finalización, estado del curso, y más.
+2. **Cursos**: Se recopiló información detallada sobre los cursos disponibles en la plataforma Canvas, incluyendo identificadores únicos, nombres de cursos, fechas de inicio y finalización, estado del curso, y más.
 
 ## 🛠️ Paso 2: Limpieza de Datos
 
