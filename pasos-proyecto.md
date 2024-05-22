@@ -14,7 +14,7 @@ La recolección de datos incluyó dos fuentes de información:
 
 Estas dos fuentes de información se obtuvieron desde la base de datos mongo, la cual fueron exportadas a formato csv. La fuente de acceso fue cargada directamente en el notebook de google colab, mientras que la fuente de información de cursos fue cargada en mongodb atlas.
 
-## 🛠️ Paso 2: Limpieza de Datos
+## 🛠️ Paso 2: Análisis Exploratorio de Datos (EDA)
 
 La limpieza de datos es un paso crucial para asegurar la calidad y precisión del análisis de estas datis. Durante este paso, se realizaron las siguientes tareas:
 
@@ -26,7 +26,7 @@ La limpieza de datos es un paso crucial para asegurar la calidad y precisión de
    
 3. **Estandarización de Formatos**: Se aseguraron que todos los campos de fecha y hora estuvieran en un formato consistente. También se estandarizaron otros campos importantes, como identificadores y nombres.
 
-## 🛠️ Paso 3: Análisis Exploratorio de Datos (EDA)
+## 🛠️ Paso 3: Limpieza y transformación de datos
 
 El análisis exploratorio de datos (EDA) se realizó para comprender mejor las características y patrones dentro de los datos. Durante este paso, se llevaron a cabo las siguientes actividades:
 
