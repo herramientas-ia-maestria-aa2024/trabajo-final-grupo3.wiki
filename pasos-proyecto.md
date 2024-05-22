@@ -4,19 +4,38 @@ Aquí se detalla cada paso seguido durante el desarrollo del proyecto, desde la 
 
 ## 🛠️ Paso 1: Recolección de Datos
 
-Descripción del paso 1.
+En este primer paso, se recolectaron los datos necesarios para el análisis. La recolección de datos incluyó dos fuentes principales:
+
+1. **Accesos de Usuarios**: Se obtuvieron registros de acceso de usuarios a diferentes páginas en la plataforma Canvas, que incluían información sobre el tiempo de interacción, el tipo de solicitud, la URL visitada, entre otros.
+   
+2. **Cursos en Canvas**: Se recopiló información detallada sobre los cursos disponibles en la plataforma Canvas, incluyendo identificadores únicos, nombres de cursos, fechas de inicio y finalización, estado del curso, y más.
 
 ## 🛠️ Paso 2: Limpieza de Datos
 
-Descripción del paso 2.
+La limpieza de datos es un paso crucial para asegurar la calidad y precisión del análisis. Durante este paso, se realizaron las siguientes tareas:
+
+1. **Eliminación de Datos Duplicados**: Se identificaron y eliminaron registros duplicados para evitar redundancias.
+   
+2. **Tratamiento de Valores Nulos**: Se manejaron los valores nulos mediante técnicas adecuadas, como la imputación con valores promedio o la eliminación de registros incompletos.
+   
+3. **Estandarización de Formatos**: Se aseguraron que todos los campos de fecha y hora estuvieran en un formato consistente. También se estandarizaron otros campos importantes, como identificadores y nombres.
 
 ## 🛠️ Paso 3: Análisis Exploratorio de Datos (EDA)
 
-Descripción del paso 3.
+El análisis exploratorio de datos (EDA) se realizó para comprender mejor las características y patrones dentro de los datos. Durante este paso, se llevaron a cabo las siguientes actividades:
+
+1. **Estadísticas Descriptivas**: Se calcularon estadísticas descriptivas, como la media, mediana, desviación estándar, entre otros, para diferentes variables del dataset.
+   
+2. **Detección de Outliers**: Se identificaron y analizaron valores atípicos que podrían afectar el análisis.
+   
+3. **Análisis de Correlación**: Se realizaron análisis de correlación para identificar relaciones entre diferentes variables.
 
 ## 🖼️ Paso 4: Visualizaciones Generadas
 
-Para una descripción detallada de las visualizaciones generadas durante el proyecto, consulta la página de [Visualizaciones](./visualizaciones).
+Para comunicar los hallazgos y facilitar la interpretación de los datos, se generaron diversas visualizaciones, incluyendo:
+
+1. **Gráficos de Barras**: Para mostrar la distribución de accesos de usuarios a lo largo del tiempo y entre diferentes contextos.
+   
 
 
 [Volver al Inicio](./Home)
