@@ -1,9 +1,9 @@
 # 📚 Marco Teórico de las Tecnologías/Librerías Usadas
 
 Para el desarrollo del proyecto se han utilizado librerías que hemos estudiado y  nuevas que, han permitido conocer la funcionalidad para aplicar y obtener los resultados esperados. A continuación, se describe cada una de ellas y sus beneficios.
-## 📌 PLATAFORMA VIRTUAL
+## 📌 Plataforma Virtual
 ### 📌 Google Colab
-## 📌 LIBRERÍAS
+## 📌 Librerias
 ### 📌 Pandas
 
 **Descripción**: Es una librería para la manipulación y análisis de datos de código abierto, flexible y fácil de usar en el lenguaje de programación Python. Se utiliza para explorar, limpiar, transformar, visualizar y analizar datos de forma rápida y eficiente-
