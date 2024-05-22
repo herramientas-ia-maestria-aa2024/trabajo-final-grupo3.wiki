@@ -2,7 +2,10 @@
 
 Para el desarrollo del proyecto se han utilizado librerías que hemos estudiado y  nuevas que, han permitido conocer la funcionalidad para aplicar y obtener los resultados esperados. A continuación, se describe cada una de ellas y sus beneficios.
 ## 📌 Plataforma Virtual
-### 📌 Google Colab
+### 📌 Google Colab: es una plataforma gratuita basada en la nube que permite escribir y ejecutar código Python directamente desde el navegador
+Beneficio 1: Permite colaboración en tiempo real
+Beneficio 2: Soporta bibliotecas populares de Python como: Matplotlib, PyTorch y Pandas, y es útil para tareas de aprendizaje automático, análisis de datos y desarrollo de prototipos.
+
 ## 📌 Librerias
 ### 📌 Pandas
 
