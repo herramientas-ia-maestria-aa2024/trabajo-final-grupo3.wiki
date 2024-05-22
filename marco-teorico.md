@@ -61,7 +61,7 @@ Para el desarrollo del proyecto se ha utilizado la plataforma Google Colab y se 
 
 ### 📌 Bokeh
 
-**Descripción**: 
+**Descripción**: Es una biblioteca de Python que simplifica el análisis y la visualización de datos. Proporciona una interfaz intuitiva similar a Tableau, lo que facilita la creación de visualizaciones interactivas y el análisis estadístico de conjuntos de datos con pocas líneas de código.
 
 **Beneficios**: 
 - Beneficio 1: 
