@@ -36,11 +36,6 @@ La limpieza y transformación de datos es un paso crucial para asegurar la calid
 
 3. **Creación de columnas**: Se crearon 5 columnas para poder obtener un análisis global del trabajo.
 
-## 🖼️ Paso 4: Visualizaciones Generadas
-
-Para comunicar los hallazgos y facilitar la interpretación de los datos, se generaron diversas visualizaciones, incluyendo:
-
-1. **Gráficos de Barras**: Para mostrar la distribución de accesos de usuarios a lo largo del tiempo y entre diferentes contextos.
    
 
 
