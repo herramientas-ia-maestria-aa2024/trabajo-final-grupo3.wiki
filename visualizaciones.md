@@ -140,6 +140,9 @@ show(p)
 
 Visualización:
 
+<img width="653" alt="l2_g2" src="https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo3/assets/23688751/9b329e70-1341-4ca3-9a69-16c5b14867b0">
+
+
 ## Librería 3: Pywalker
 
 Descripción: Utilizando la librería Pywalker, se exploraron los datos de manera interactiva. Pywalker proporciona una interfaz gráfica que permite generar visualizaciones y análisis de datos rápidamente.
