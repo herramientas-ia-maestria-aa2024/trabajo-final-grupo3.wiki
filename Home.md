@@ -1,6 +1,6 @@
 # 🏠 Proyecto final - Wiki
 
-Bienvenido a la wiki del proyecto. Aquí encontrarás toda la documentación necesaria para comprender y trabajar con el proyecto. Utiliza el índice a continuación para navegar por las secciones principales.
+Bienvenido a la wiki del proyecto. Aquí encontrarás toda la documentación necesaria para comprender el trabajo final para la materia de Herramientas para la Inteligencia Artificial. Utiliza el índice a continuación para navegar por las secciones principales.
 
 ## 📑 Índice de Contenidos
 
