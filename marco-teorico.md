@@ -1,12 +1,13 @@
 # 📚 Marco Teórico de las Tecnologías/Librerías Usadas
 
-Para el desarrollo del proyecto se han utilizado librerías que hemos estudiado y  nuevas que, han permitido conocer la funcionalidad para aplicar y obtener los resultados esperados. A continuación, se describe cada una de ellas y sus beneficios.
+Para el desarrollo del proyecto se ha utilizado la plataforma Google Colab y se ha utilizado librerías que hemos estudiado y nuevas que, han permitido conocer la funcionalidad para aplicar y obtener los resultados esperados. A continuación, se describe la tecnología empleada y sus beneficios.
+
 ## 📌 Plataforma Virtual
 ### 📌 Google Colab 
 **Descripción:** Es una plataforma gratuita basada en la nube que permite escribir y ejecutar código Python directamente desde el navegador
 
 **Beneficios**
-- Beneficio 1: Permite colaboración en tiempo real
+- Beneficio 1: Permite colaboración y compartir proyectos en tiempo real
 - Beneficio 2: Soporta bibliotecas populares de Python como: Matplotlib, PyTorch y Pandas, y es útil para tareas de aprendizaje automático, análisis de datos y desarrollo de prototipos.
 
 ## 📌 Librerias
