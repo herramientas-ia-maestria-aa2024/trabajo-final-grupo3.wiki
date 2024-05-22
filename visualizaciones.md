@@ -170,10 +170,12 @@ Visualización:
 
 
 ### Gráfica 2
-Nombre:
-
-Código:
+Nombre: Total de accesos por día de la semana agrupados por curso
 
 Visualización:
+
+<img width="997" alt="l3_g2" src="https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo3/assets/23688751/44a4107c-e320-4651-add5-41deff4b7ea0">
+
+
 
 [Volver al Inicio](./Home)
