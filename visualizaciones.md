@@ -6,7 +6,7 @@ En esta sección se describe brevemente cada una de las visualizaciones generada
 
 Descripción: Utilizando la librería Matplotlib, se generaron visualizaciones estáticas y de alta calidad. Matplotlib es una librería de Python ampliamente utilizada para crear gráficos bidimensionales en una variedad de formatos.
 
-Instalación: Para instalar Matplotlib, usa el comando `pip install matplotlib`.
+Instalación: Para instalar Matplotlib, utilizar el comando `pip install matplotlib`.
 
 Importación de librerias: 
 `import matplotlib.pyplot as plt`.
@@ -59,7 +59,7 @@ Visualización:
 
 Descripción: Utilizando la librería Bokeh, se crearon visualizaciones interactivas que permiten una exploración más dinámica de los datos.
 
-Instalación: Para instalar Matplotlib, usa el comando `pip install bokeh`.
+Instalación: Para instalar Matplotlib, utilizar el comando `pip install bokeh`.
 
 Importación de librerias: 
 
@@ -145,7 +145,7 @@ Visualización:
 Descripción: Utilizando la librería Pywalker, se exploraron los datos de manera interactiva. Pywalker proporciona una interfaz gráfica que permite generar visualizaciones y análisis de datos rápidamente.
 
 
-Instalación: Para instalar Pywalker, usa el comando `pip install pygwalker`.
+Instalación: Para instalar Pywalker, utilizar el comando `pip install pygwalker`.
 
 Importación de librerias: 
 `import pygwalker as pyg`.
