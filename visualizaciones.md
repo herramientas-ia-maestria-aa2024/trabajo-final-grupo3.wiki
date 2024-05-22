@@ -162,11 +162,12 @@ Al ejecutar el comando nos mostrara una interfaz como esta
 
 
 ### Gráfica 1
-Nombre:
-
-Código:
+Nombre: Total de minutos de interacción por jornada de cada curso
 
 Visualización:
+
+<img width="983" alt="l1_g3" src="https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo3/assets/23688751/ddec8c27-69c5-43f5-a0d5-31e7dafeaa12">
+
 
 ### Gráfica 2
 Nombre:
