@@ -14,7 +14,7 @@ Importación de librerias:
 ### Gráfica 1
 Nombre: Gráfico de valores nulos del dataset.
 
-
+<img width="500" alt="l1_g1" src="https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo3/assets/16825761/726e51fc-7b57-465a-9948-43f23bc9d62e">
 
 Código:
 ```python
