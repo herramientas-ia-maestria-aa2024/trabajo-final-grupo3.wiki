@@ -23,7 +23,7 @@ Los principales resultados obtenidos fueron:
 
 Durante el desarrollo del proyecto, se aprendieron las siguientes lecciones:
 
-- Lección 1
+- Lección 1: 
 - Lección 2
 - Lección 3
 
