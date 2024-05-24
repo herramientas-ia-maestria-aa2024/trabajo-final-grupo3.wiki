@@ -23,9 +23,9 @@ Los principales resultados obtenidos fueron:
 
 Durante el desarrollo del proyecto, se aprendieron las siguientes lecciones:
 
-- Lección 1: 
-- Lección 2
-- Lección 3
+- Lección 1: Trabajar con dataset cangada en directamente en la plataforma (Google Colab)y en una base de datos como servicio (Mondo Atlas)
+- Lección 2: Presentar los resultados de forma visual 
+
 
 ## 🔮 Trabajos Futuros
 
