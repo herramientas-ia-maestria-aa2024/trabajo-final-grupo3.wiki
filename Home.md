@@ -40,7 +40,7 @@ Aquí se detalla cada paso seguido durante el desarrollo del proyecto, desde la 
 
 ## 📝 Conclusiones
 
-En esta sección se presentan las conclusiones del proyecto, incluyendo los resultados obtenidos, las lecciones aprendidas y posibles trabajos futuros.
+En esta sección se presentan las conclusiones del proyecto, incluyendo los resultados obtenidos y las lecciones aprendidas.
 
 ---
 
