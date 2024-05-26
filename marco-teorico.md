@@ -27,6 +27,14 @@ Para el desarrollo del proyecto se ha utilizado la plataforma Google Colab y se 
 - Beneficio 1: Permite establecer conexiones con una instancia de MongoDB, ya sea local o remota, y gestionar estas conexiones de manera eficiente.
 - Beneficio 2: Soporta la creación de consultas complejas y la aplicación de filtros, permitiendo extraer datos específicos de manera eficiente.
 
+### 📌 Urllib
+
+**Descripción**: Es un módulo en la biblioteca estándar de Python que proporciona varias utilidades para trabajar con URLs (Uniform Resource Locators). Urllib.parse este submódulo ofrece funciones para analizar (parsear) URLs y manipularlas de manera segura.
+
+**Beneficios**:
+- Beneficio 1: Aseguran que las URLs generadas y manipuladas sean válidas y seguras, lo que ayuda a prevenir errores y ataques de seguridad como inyecciones de código.
+- Beneficio 2: Une las partes de una URL en una sola cadena de URL, lo que facilita la creación de URLs completas a partir de componentes individuales.
+
 ###📌 **Seaborn**
 
 **Descripción**: Es una librería  de visualización de datos en Python construida sobre Matplotlib, permite crear gráficos estadísticos de forma fácil.
