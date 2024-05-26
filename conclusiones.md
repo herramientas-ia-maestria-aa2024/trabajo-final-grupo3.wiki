@@ -27,10 +27,6 @@ Durante el desarrollo del proyecto, se aprendieron las siguientes lecciones:
 - Lección 2: Presentar los resultados de forma visual 
 
 
-## 🔮 Trabajos Futuros
-
-Propuestas para trabajos futuros incluyen...
-
 ---
 
 [Volver al Inicio](./Home)
