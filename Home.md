@@ -56,10 +56,10 @@ En esta sección se presentan las conclusiones del proyecto, incluyendo los resu
 
 ## 👥 Colaboradores
 
-- **María Juarez** - [GitHub](https://github.com/colaborador1)
-- **Fabricio Paredes** - [GitHub](https://github.com/colaborador1)
-- **Roberto Valladolid** - [GitHub](https://github.com/colaborador1)
-- **Bryant Portilla** - [GitHub](https://github.com/colaborador1)
+- **María Juarez** 
+- **Fabricio Paredes** 
+- **Roberto Valladolid** 
+- **Bryant Portilla** 
 
 ---
 
