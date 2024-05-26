@@ -9,7 +9,7 @@ Los principales resultados obtenidos fueron:
 
 * La limpieza y transformación de datos permitió realizar estadísticas descriptivas para evaluar la calidad de los datos, la estandarización de formatos de fecha y hora para asegurar la consistencia, y la creación de cinco nuevas columnas (created_at_day, working_day, total_interaction_minutes, access_at) que permitieron un análisis más exhaustivo y global.​
 
-* El uso de las librerias: Matplotlib, Bokeh y Pywalker permitieron presentar los resultados de forma gráfica, como:​
+* El uso de las librerías: Matplotlib, Bokeh y Pywalker permitieron presentar los resultados de forma gráfica, como:​
 
 > * Total de accesos por día de la semana​
 > * Minutos Totales de Interacción por día​
@@ -23,8 +23,12 @@ Los principales resultados obtenidos fueron:
 
 Durante el desarrollo del proyecto, se aprendieron las siguientes lecciones:
 
-- Lección 1: Trabajar con dataset cangada en directamente en la plataforma (Google Colab)y en una base de datos como servicio (Mondo Atlas)
-- Lección 2: Presentar los resultados de forma visual 
+- Uso de herramientas colaborativas como GoogleColab
+- Lectura de datasets en .csv directamente desde notebook
+- Lectura de una base de datos(MongoDb) desde el notebook
+- Análisis, limpieza y preparación de los datasets
+- Combinación y agrupación de datasets
+- Visualización de los resultados a través de gráficas con librerías Matplotlib, Bokeh, Pywalker
 
 
 ---
