@@ -68,7 +68,18 @@ sns.heatmap(datadb.isnull(), cbar=False)
 plt.show()
 ```
 Visualización:
+
 ![image](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo3/assets/70296131/e13d583e-64c3-4acc-8ccd-cfcb5016c0b1)
+
+
+Datos faltantes en el dataset de Accesos de usaurios:
+Código:
+```python
+df_page_view.missing.missing_value_heatmap ()
+```
+Visualización:
+
+![image](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo3/assets/70296131/b3d4cac4-aac0-4fca-814e-c24d73cdc7b5)
 
 
 1. **Eliminación de Datos Duplicados**: No se identificaron registros duplicados, debido a que la obtención de información se la realizó de registros únicos.
