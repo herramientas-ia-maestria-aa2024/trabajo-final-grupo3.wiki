@@ -9,8 +9,50 @@ En este primer paso, se recolectaron datos necesarios para el trabajo final. Est
 La recolección de datos incluyó dos fuentes de información:
 
 1. **Accesos de Usuarios**: Se obtuvo registros de accesos de usuarios a diferentes cursos de la plataforma Canvas. La información es de desde el 08/04/2024 al 14/04/2024, que corresponde a la primera semana de abril, que incluye información sobre el tiempo de interacción, el tipo de solicitud, la URL visitada, entre otros.
+
+Código:
+```python
+ruta = '/content/trabajo-final-grupo3/pages_views.csv'
+df_page_view = pd.read_csv(ruta)
+df_page_view.head(5)
+```
    
 2. **Cursos**: Se obtuvo registros de algunos cursos disponibles en la plataforma Canvas, incluyendo identificadores únicos, nombres de cursos, fechas de inicio y finalización, estado del curso, entre otros campo.
+
+Código:
+```python
+username = "herramientas"
+password = "herramientas"
+database = "herramientas"
+mongo_url = f"mongodb+srv://{username}:{password}@herramientas.3wbmmdk.mongodb.net/?retryWrites=true&w=majority"
+
+# Intentar conectar a MongoDB
+try:
+    client = MongoClient(
+        mongo_url,
+        tls=True,
+        tlsAllowInvalidCertificates=True,
+        connectTimeoutMS=30000,
+        serverSelectionTimeoutMS=30000,
+        socketTimeoutMS=30000
+    )
+    db = client[database]
+    collection = db['courses']
+
+    # Recupera los documentos de la colección
+    documents = collection.find()
+
+    # Convierte los documentos en una lista y luego en un DataFrame
+    datadb = pd.DataFrame(list(documents))
+
+    if documents:
+       # Muestra un sample del DataFrame
+      print(datadb.head())
+    else:
+        print("No se encontraron documentos que coincidan con el filtro.")
+except Exception as e:
+    print(f"Error al conectar a MongoDB: {e}")
+```
 
 Estas dos fuentes de información se obtuvieron desde la base de datos mongo, la cual fueron exportadas a formato csv. La fuente de acceso fue cargada directamente en el notebook de google colab, mientras que la fuente de información de cursos fue cargada en mongodb atlas.
 
