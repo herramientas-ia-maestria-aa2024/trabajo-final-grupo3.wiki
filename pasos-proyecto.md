@@ -14,7 +14,6 @@ Código:
 ```python
 ruta = '/content/trabajo-final-grupo3/pages_views.csv'
 df_page_view = pd.read_csv(ruta)
-df_page_view.head(5)
 ```
    
 2. **Cursos**: Se obtuvo registros de algunos cursos disponibles en la plataforma Canvas, incluyendo identificadores únicos, nombres de cursos, fechas de inicio y finalización, estado del curso, entre otros campo.
@@ -61,6 +60,16 @@ Estas dos fuentes de información se obtuvieron desde la base de datos mongo, la
 El análisis exploratorio de datos (EDA) se realizó para comprender mejor las características y patrones dentro de los datos. Durante este paso, se llevaron a cabo las siguientes actividades:
 
 1. **Análisis de datos**: Se identificó el volumen de información de cada dataset, las variables o columnas de cada fuente de información, además de valores nulos. Esta información fue graficada para entender los datos de manera visual.
+
+Datos faltantes en el dataset de Cursos:
+Código:
+```python
+sns.heatmap(datadb.isnull(), cbar=False)
+plt.show()
+```
+Visualización:
+![image](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo3/assets/70296131/e13d583e-64c3-4acc-8ccd-cfcb5016c0b1)
+
 
 1. **Eliminación de Datos Duplicados**: No se identificaron registros duplicados, debido a que la obtención de información se la realizó de registros únicos.
    
