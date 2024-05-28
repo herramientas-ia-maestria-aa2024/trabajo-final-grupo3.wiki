@@ -35,7 +35,7 @@ Para el desarrollo del proyecto se ha utilizado la plataforma Google Colab y se 
 - Beneficio 1: Aseguran que las URLs generadas y manipuladas sean válidas y seguras, lo que ayuda a prevenir errores y ataques de seguridad como inyecciones de código.
 - Beneficio 2: Une las partes de una URL en una sola cadena de URL, lo que facilita la creación de URLs completas a partir de componentes individuales.
 
-###📌 Seaborn
+### 📌 Seaborn
 
 **Descripción**: Es una librería  de visualización de datos en Python construida sobre Matplotlib, permite crear gráficos estadísticos de forma fácil.
 
